@@ -6,7 +6,7 @@ sentence-transformers==6.1.0
 faiss-cpu==1.8.0
 
 # Tier 3: T5-small fine-tuning + ONNX export
-transformers==5.19.0
+transformers==5.25.0
 torch==2.13.0
 onnx==1.23.2
 onnxruntime==1.30.0
