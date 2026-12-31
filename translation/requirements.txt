@@ -1,9 +1,9 @@
 # Agent 5 — ASL Translation Engine
-# Python 3.11 or 3.12 (onnxruntime 1.30 has no cp310 wheel, faiss-cpu 1.8.0 none for cp313)
+# Python 3.11 or 3.12 (transformers 5.27 needs 3.11, pandas 2.2.2 has no cp313 wheel)
 
 # Tier 2: sentence embedding + vector similarity
 sentence-transformers==6.3.0
-faiss-cpu==1.8.0
+faiss-cpu==1.13.2
 
 # Tier 3: T5-small fine-tuning + ONNX export
 transformers==5.27.1
@@ -13,9 +13,9 @@ onnxruntime==1.30.0
 
 # Data handling
 datasets==5.1.0
-pyarrow==25.0.1  # 26 and later need NumPy 2
+pyarrow==26.0.1
 pandas==2.2.2
-numpy==1.26.4
+numpy==2.3.5
 
 # Evaluation
 sacrebleu==2.4.2
